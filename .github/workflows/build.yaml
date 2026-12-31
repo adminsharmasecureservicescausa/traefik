@@ -1,10 +1,6 @@
 name: Build Binaries
 
-on:
-  pull_request:
-    branches:
-      - '*'
-
+on: workflow_dispatch
 env:
   GO_VERSION: 1.17
   CGO_ENABLED: 0
