@@ -1,11 +1,6 @@
 name: Build experimental image on branch
 
-on:
-  push:
-    branches:
-      - master
-      - v*
-
+on: workflow_dispatch
 jobs:
 
   experimental:
